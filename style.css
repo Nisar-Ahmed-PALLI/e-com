@@ -1,0 +1,301 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Raleway", sans-serif;
+}
+
+.link-text {
+  text-decoration: none;
+  color: black;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 10px;
+  background-color: #f5efef;
+}
+
+.logo {
+  height: 30px;
+  width: auto;
+}
+
+.list {
+  display: flex;
+  list-style: none;
+  margin-left: 40px;
+  padding: 0;
+  font-size: 18px;
+  gap: 25px;
+  cursor: pointer;
+  color: rgb(3, 3, 3);
+}
+
+.size {
+  height: 25px;
+  width: auto;
+  margin-left: 15px;
+}
+
+.nav-logo {
+  display: flex;
+  justify-content: end;
+  margin-left: 250px;
+  padding: 0;
+}
+
+
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+.slider img {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  animation: slide 9s infinite;
+}
+.slider img:nth-child(1) { animation-delay: 0s; }
+.slider img:nth-child(2) { animation-delay: 3s; }
+.slider img:nth-child(3) { animation-delay: 6s; }
+
+@keyframes slide {
+  0%, 30% { opacity: 1; }
+  33%, 100% { opacity: 0; }
+}
+
+/* head class for h2 and paragraph */
+
+.head{
+  text-align: center;
+  margin-top: 50px;
+  
+}
+
+/* card work  */
+
+.cards{
+  margin-top: 50px;
+  display: flex;
+  justify-content:space-evenly;
+}
+
+.card{
+  width: 180px;
+  height: 300px;
+  /* border: 1px solid black; */
+  align-items: center;
+  text-align: center;
+  box-shadow: 0px 0px 5px 1px black;
+}
+
+
+.card img{
+  width: 180px;
+  height: 220px;
+}
+
+.card p{
+  margin-top: 18px;
+}
+
+.head2{
+  margin-top: 50px;
+  text-align: center;
+}
+
+
+.head2 p{
+  margin-bottom: 20px;
+}
+
+
+.head2 button{
+  width: 120px;
+  height: 40px;
+  background-color: white;
+  margin-left: 20px;
+  margin-top: 20px;
+
+}
+
+button:hover{
+  background-color: black;
+  color: white;
+}
+
+
+.cont1{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 20px;
+  background-color: azure;
+
+}
+
+
+.card2{
+  width: 260px;
+  height: 360px;
+  border: 2px solid black;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#img2{
+  width: 260px;
+  height: 250px;
+
+}
+
+.card2 p{
+  margin-top: 20px;
+  font-size: 1.4rem;
+}
+
+
+
+.head3{
+  text-align: center;
+  margin-top: 50px;
+  
+}
+
+.card3{
+  width: 250px;
+  height: 200px;
+  text-align: center;
+  box-shadow: 0px 0px 7px 0px black;
+}
+
+.card3 i{
+  font-size: 2rem;
+  color: rgb(109, 207, 207);
+  margin-top: 20px;
+}
+
+.card3 h3 {
+  margin-top: 20px;
+}
+
+.card3 p{
+  margin-top: 10px;
+}
+
+.ship{
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 40px;
+}
+
+#ship{
+  border-bottom: 3px solid rgb(72, 72, 214);
+}
+
+#pay{
+  border-bottom: 3px solid red;
+}
+
+#pay i{
+  color: red;
+}
+
+#ret{
+  border-bottom: 3px solid green;
+}
+
+#ret i{
+  color: green;
+}
+
+#sup{
+  border-bottom:3px solid rgb(232, 180, 83);
+}
+
+#sup i{
+  color: orange;
+}
+
+
+
+
+
+
+
+
+
+.footer {
+  background-color: #f0eeee;
+  margin-top: 20px;
+}
+
+.footer-container {
+  display: flex;
+  /* justify-content:space-between; */
+  padding: 20px 10px;
+  /* margin-left: 80px; */
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  margin-left: 90px;
+  /* gap: 100px; */
+}
+
+h5 {
+  font-size: 25px;
+}
+
+.footer-text {
+  text-align: left;
+  width: 220px;
+  font-size: large;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-list {
+  text-align: left;
+  width: 220px;
+  font-size: large;
+  margin-top: 10px;
+  color: rgb(160, 158, 156);
+  list-style: none;
+}
+
+.text-list {
+  padding-top: 8px;
+  cursor: pointer;
+}
+
+.text-list:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  width: 25px;
+  border: 1px;
+  border-radius: 5px;
+}
+
+h4 {
+  text-align: center;
+  font-size: 25px;
+}
+
+.rights {
+  margin-top: 20px;
+  text-align: center;
+  font-size: large;
+  color: rgb(160, 158, 156);
+  height: 50px;
+}
+
