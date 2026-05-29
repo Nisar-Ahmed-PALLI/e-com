@@ -87,7 +87,7 @@
 
 .card{
   width: 180px;
-  height: 300px;
+  height: 310px;
   /* border: 1px solid black; */
   align-items: center;
   text-align: center;
@@ -100,6 +100,12 @@
   height: 220px;
 }
 
+.card img:hover{
+  width: 182px;
+  height: 223px;
+  border-radius: 3px;
+  overflow: hidden;
+}
 .card p{
   margin-top: 18px;
 }
@@ -299,3 +305,22 @@ h4 {
   height: 50px;
 }
 
+
+
+select{
+  width: 130px;
+  height: 30px;
+  background-color: #f0eeee;
+  border: none;
+  font-size: large;
+}
+
+.dropdown:hover{
+  cursor:pointer;
+}
+
+.dropdown{
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
